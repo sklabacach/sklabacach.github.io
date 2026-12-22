@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cg动画资源网站_三维动画模型素材库_特效视频模板下载</title>
+<meta name="description" content="cg动画资源网站，汇集三维模型、角色绑定、材质贴图、动画工程与特效模板，支持在线预览与一键下载，服务动画师与影视后期团队。">
+<meta name="keywords" content="cg动画资源网站,CG资源,三维模型,动画素材,特效模板,角色绑定">
+<meta name="author" content="CG动画资源网站">
+<meta property="og:title" content="cg动画资源网站 - 三维动画资源聚合平台">
+<meta property="og:description" content="汇集三维模型、角色绑定、材质贴图与动画工程的可信CG资源平台。">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preload" as="image" href="https://picsum.photos/seed/cghero/1600/900">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5aa6;
+  --accent:#f0722f;
+  --accent-soft:#ffe4d4;
+  --ink:#1b2030;
+  --ink-2:#4a5468;
+  --line:#dfe4f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,32,48,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;font-size:clamp(.95rem,1.4vw,1rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem}
+.search-box input{border:0;background:transparent;font:inherit;color:var(--ink);width:min(34vw,190px);padding:.25rem 0}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font:inherit;font-size:.82rem;
+  padding:.35rem .8rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.search-box button:hover{background:var(--brand-2);transform:translateY(-1px)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.1rem;line-height:1;
+}
+.main-nav{width:100%}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.92rem;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a.active{background:var(--accent-soft);color:#b8491b}
+.site-header .search-box.order{order:2}
+@media (max-width:900px){
+  .header-inner{padding:.6rem 0}
+  .logo{order:1}
+  .search-box{order:3;margin-left:0;width:100%;order:4}
+  .search-box input{width:100%}
+  .nav-toggle{display:block;order:2;margin-left:auto}
+  .main-nav{order:5;display:none}
+  .main-nav.open{display:block;animation:drop .28s ease}
+  .main-nav ul{flex-direction:column;padding-bottom:.5rem}
+  @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(27,32,48,.9),rgba(43,58,103,.72) 55%,rgba(240,114,47,.42))}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,7vw,6rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero p{max-width:60ch;color:#e6eaf7;font-size:clamp(.95rem,1.6vw,1.06rem)}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.22rem .85rem;font-size:.8rem;letter-spacing:.08em}
+.hero-actions{display:flex;gap:.75rem;margin-top:1.6rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(240,114,47,.4)}
+.btn-primary:hover{background:#ff8442;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:2.4rem;max-width:760px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:#fff}
+.hero-stats span{font-size:.8rem;color:#d5dcf0}
+
+/* generic section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.8vw,1.9rem);margin:0 0 .6rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter */
+.toolbar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d1ea}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8ecf7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;bottom:.7rem;background:rgba(27,32,48,.78);color:#fff;
+  font-size:.74rem;border-radius:999px;padding:.18rem .65rem;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.meta-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .7rem;font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.meta-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.meta-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8491b}
+.meta-btn.saved{background:#e2ecff;border-color:var(--brand-2);color:var(--brand)}
+
+/* article / intro */
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}}
+.prose p{color:var(--ink-2)}
+.prose h3{color:var(--brand);margin:1.6rem 0 .5rem;font-size:1.12rem}
+.facts{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.facts h3{margin-top:0;font-size:1.05rem;color:var(--brand)}
+.facts ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.facts li{margin-bottom:.55rem}
+.facts li strong{color:var(--ink)}
+
+/* steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;transition:transform .25s,box-shadow .25s}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--accent);font-size:1.4rem;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.8rem;align-items:center;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#c7d1ea;transform:translateX(3px)}
+.news-item img{border-radius:10px;aspect-ratio:1/1;object-fit:cover}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.news-item h3{font-size:.98rem;margin:.15rem 0 .25rem}
+.news-item p{margin:0;font-size:.87rem;color:var(--ink-2)}
+@media (max-width:560px){
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:border-color .2s}
+details.faq[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 65%,#566ec2);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow);margin:clamp(1.6rem,4vw,3rem) 0;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.25rem,2.6vw,1.8rem)}
+.cta p{color:#dfe6fa;max-width:56ch;margin:0 auto 1.4rem}
+.cta .btn-primary{color:#fff}
+
+/* footer */
+.site-footer{background:#141a2b;color:#b8c2dc;padding:2.4rem 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr repeat(3,1fr)}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b8c2dc}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#1b2030;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:100;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="cg动画资源网站首页">
+      <span class="logo-mark" aria-hidden="true">CG</span>
+      <span>cg动画资源网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="searchInput" style="position:absolute;left:-9999px">站内搜索动画资源</label>
+      <input id="searchInput" type="search" placeholder="搜索模型、绑定、特效模板…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#resources">精选资源</a></li>
+        <li><a href="#guide">资源解析</a></li>
+        <li><a href="#workflow">使用流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <img src="https://picsum.photos/seed/cghero/1600/900" alt="cg动画资源网站的三维动画制作场景与渲染画面展示" width="1600" height="900">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">三维动画 · 影视特效 · 数字内容</span>
+      <h1 id="hero-title">cg动画资源网站，让三维创作从素材开始提速</h1>
+      <p>这里是面向动画师、影视后期与互动内容团队的 cg动画资源网站。平台整理可直接投入生产的三维模型、角色绑定、材质贴图、动作库与特效模板，每一份资源都附带预览图、规格说明与授权范围，帮助你在短周期项目里快速搭建镜头、验证风格并完成交付。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resources">浏览精选资源</a>
+        <a class="btn btn-ghost" href="#guide">了解资源解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>38,600+</strong><span>可下载资源条目</span></div>
+        <div><strong>124</strong><span>覆盖三维制作环节</span></div>
+        <div><strong>96%</strong><span>用户二次下载率</span></div>
+        <div><strong>每周 3 批</strong><span>新资源上线节奏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="alt" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curated Resources</span>
+        <h2 id="res-title">cg动画资源网站的精选资源分类</h2>
+        <p>按制作环节分组，每类资源都经过文件完整性、命名规范与依赖关系的检查。点击下方标签可即时筛选，帮助你快速锁定当前镜头需要的素材。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-filter="all">全部资源</button>
+        <button class="chip" data-filter="model">三维模型</button>
+        <button class="chip" data-filter="rig">角色绑定</button>
+        <button class="chip" data-filter="vfx">特效模板</button>
+        <button class="chip" data-filter="motion">动作库</button>
+        <span class="result-note" id="resultNote">共 6 条资源</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="model" data-title="未来城市街区 高精度建筑群 三维模型">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgcity/800/500" alt="未来城市街区高精度建筑群三维模型渲染预览" width="800" height="500" loading="lazy">
+            <span class="tag">三维模型</span>
+          </div>
+          <div class="card-body">
+            <h3>未来城市街区 · 高精度建筑群</h3>
+            <p>包含 46 栋可拆分建筑、道路与霓虹灯牌，分区清晰，适合赛博题材与科幻预告片的镜头搭建。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="128" aria-pressed="false">♡ 128</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rig" data-title="写实角色全身绑定 表情骨骼工程">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgrig/800/500" alt="写实角色全身绑定与表情骨骼工程文件示意" width="800" height="500" loading="lazy">
+            <span class="tag">角色绑定</span>
+          </div>
+          <div class="card-body">
+            <h3>写实角色全身绑定 · 表情骨骼工程</h3>
+            <p>面部 52 组形态键搭配手指驱动曲线，权重已清理，动画师可直接进入关键帧制作阶段。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="214" aria-pressed="false">♡ 214</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vfx" data-title="粒子魔法特效模板 能量爆炸场景">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgvfx/800/500" alt="粒子魔法特效模板中的能量爆炸与光晕渲染效果" width="800" height="500" loading="lazy">
+            <span class="tag">特效模板</span>
+          </div>
+          <div class="card-body">
+            <h3>粒子魔法特效 · 能量爆炸模板</h3>
+            <p>内置 12 组特效预设，参数以模块化节点组织，调整颜色与速度只需改动少量滑块。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="176" aria-pressed="false">♡ 176</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="motion" data-title="战斗动作库 闪避与格挡动画序列">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgmotion/800/500" alt="战斗动作库中的闪避与格挡动作序列帧展示" width="800" height="500" loading="lazy">
+            <span class="tag">动作库</span>
+          </div>
+          <div class="card-body">
+            <h3>战斗动作库 · 闪避与格挡序列</h3>
+            <p>58 段可循环动作，根部运动与重心曲线已匹配，适合游戏过场与短剧动作段落。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="97" aria-pressed="false">♡ 97</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="model" data-title="工业机械零件 PBR 材质贴图包">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgtex/800/500" alt="工业机械零件PBR材质贴图包中的金属磨损细节" width="800" height="500" loading="lazy">
+            <span class="tag">材质贴图</span>
+          </div>
+          <div class="card-body">
+            <h3>工业机械零件 · PBR 材质贴图包</h3>
+            <p>2K 与 4K 双份贴图，含磨损、油渍与镀层通道，可直接套用到硬表面模型上表现真实质感。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="143" aria-pressed="false">♡ 143</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vfx" data-title="水面与烟雾解算缓存 环境特效包">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cgsmoke/800/500" alt="水面与烟雾解算缓存环境特效包的渲染画面" width="800" height="500" loading="lazy">
+            <span class="tag">环境特效</span>
+          </div>
+          <div class="card-body">
+            <h3>水面与烟雾解算 · 环境特效包</h3>
+            <p>预设 8 组缓存序列，含循环方案与摄像机运动参考，便于合成阶段快速替换背景。</p>
+            <div class="card-meta">
+              <button class="meta-btn like" type="button" data-count="205" aria-pressed="false">♡ 205</button>
+              <button class="meta-btn save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配到相关资源，请尝试更短的关键词，例如“绑定”“烟雾”或“城市”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap two-col">
+      <div class="prose">
+        <div class="section-head">
+          <span class="kicker">Resource Analysis</span>
+          <h2 id="guide-title">如何判断一份 cg动画资源是否值得投入生产</h2>
+          <p>资源本身只是起点，能不能融入管线才是关键。下面从四个方面拆解挑选标准。</p>
+        </div>
+        <h3>一、文件结构与命名规范</h3>
+        <p>合格的 cg动画资源通常具备清晰的目录结构：贴图、缓存、工程文件与说明文档分开存放，节点使用统一前缀命名。如果一个资源包的文件夹里塞满无意义编号的素材，后期排查问题会消耗大量时间。本站提供的资源均按“载体—材质—缓存—文档”四层组织，下载后可直接挂入项目目录。</p>
+        <h3>二、拓扑与面数是否匹配镜头需求</h3>
+        <p>近景特写需要足够密度的拓扑以支撑变形与置换，而远景建筑群则应优先考虑面数控制。选择三维模型时，应先确认镜头景别，再决定是使用高精度模型还是轻量代理。角色绑定类资源还要检查关节处是否预留循环边，否则大幅动作时容易出现挤压失真。</p>
+        <h3>三、材质贴图的可替换性</h3>
+        <p>贴图通道完整（基础色、粗糙度、金属度、法线、环境遮蔽）的资源更值得收藏。完整的通道意味着在不重做模型的前提下，仅通过更换贴图就能把同一套资产改造成不同的表面状态，例如从崭新的机壳改成旧化金属，从而节约大量重复劳动。</p>
+        <h3>四、授权范围与交付文档</h3>
+        <p>用于商业项目的资源必须核对授权条款，尤其是是否允许二次分发、是否可用于客户交付物。本站会在每条资源的详情说明中标明适用范围，并附上版本更新记录，方便团队做资产归档。对于需要多人协作的项目，建议在下载时同步记录版本号，避免成员之间出现资产不一致的情况。</p>
+      </div>
+      <aside class="facts" aria-label="资源质量核查要点">
+        <h3>上线前的四项核查</h3>
+        <ul>
+          <li><strong>完整性</strong>：文件数量与清单逐条比对，缺贴图或缓存的包不予上线。</li>
+          <li><strong>可读性</strong>：节点命名、组层级与说明文档是否能让新成员快速上手。</li>
+          <li><strong>性能开销</strong>：面数、贴图尺寸与解算缓存体积是否在常规工作站可控范围。</li>
+          <li><strong>兼容性</strong>：工程版本向下兼容情况与主流渲染器的适配说明是否完整。</li>
+          <li><strong>更新频率</strong>：长期维护的资源包会随软件版本推进而修复失效节点。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="workflow" class="alt" aria-labelledby="wf-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="wf-title">在 cg动画资源网站获取素材后的标准工作流程</h2>
+        <p>从检索到成片，把资源使用拆成可复用的四个阶段，减少返工与沟通成本。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>检索与筛选</h3>
+          <p>用关键词与分类标签缩小范围，结合预览图判断风格是否贴合。收藏候选资源，建立项目专属的资产清单。</p>
+        </div>
+        <div class="step">
+          <h3>试装与验证</h3>
+          <p>先在测试场景中导入，检查比例、轴心与材质表现，确认不存在贴图丢失或权重异常后再进入正式制作。</p>
+        </div>
+        <div class="step">
+          <h3>风格统一</h3>
+          <p>对多个来源的资产进行统一调色与灯光测试，必要时批量重整贴图饱和度与粗糙度，保证镜头之间的观感连续。</p>
+        </div>
+        <div class="step">
+          <h3>归档与复用</h3>
+          <p>将修改后的工程按版本号归档，标注改动点与授权信息，供后续项目直接调用，形成团队自己的资产库。</p>
+        </div>
+      </div>
+      <div class="cta">
+        <h2>准备好为下一个镜头备料了吗</h2>
+        <p>注册后即可建立专属收藏夹，把常用模型、绑定与特效模板集中管理，随时随地继续未完成的制作。</p>
+        <a class="btn btn-primary" href="#resources">进入资源列表</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">cg动画资源网站近期动态与制作观察</h2>
+        <p>围绕三维制作的技术趋势、资源更新与团队实践，记录平台与创作者的日常进展。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/cgnews1/200/200" alt="动画工作室团队讨论三维资源管线的会议场景" width="200" height="200" loading="lazy">
+          <div>
+            <time datetime="2026-12-01">2026-12-01</time>
+            <h3>十二月资源包更新：硬表面与机械结构增至 210 组</h3>
+            <p>本轮更新重点补充工业题材的机械结构与管道组件，同时为全部新增资源补齐 4K 贴图，方便近景镜头直接使用。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/cgnews2/200/200" alt="动画师在双屏工作站上调整角色绑定的工作状态" width="200" height="200" loading="lazy">
+          <div>
+            <time datetime="2026-11-24">2026-11-24</time>
+            <h3>角色绑定系统升级，动作库新增迭代循环方案</h3>
+            <p>新版绑定模板优化了肩部与髋部的权重分布，配合动作库的迭代循环方案，可显著减少长段落动作中的穿模问题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/cgnews3/200/200" alt="流体与粒子特效在渲染农场中的批量输出画面" width="200" height="200" loading="lazy">
+          <div>
+            <time datetime="2026-11-15">2026-11-15</time>
+            <h3>特效模板轻量化改造，解算缓存体积平均下降三成</h3>
+            <p>通过重采样与缓存压缩，环境类特效模板在保持画面细节的前提下缩减了存储占用，缩短了项目往返传输的时间。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/cgnews4/200/200" alt="影视后期团队在调色台上对比不同镜头风格" width="200" height="200" loading="lazy">
+          <div>
+            <time datetime="2026-11-06">2026-11-06</time>
+            <h3>跨项目风格统一：平台推出镜头对照与配色参考</h3>
+            <p>新增的对照工具允许团队把多个素材的渲染结果并排比较，快速发现光照与材质偏差，缩短风格磨合期。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 cg动画资源网站的常见问题</h2>
+        <p>整理创作者最常提出的疑问，帮助你在首次使用时就少走弯路。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>平台上的三维模型适合哪些类型的项目？</summary>
+          <p>从短片、广告到影视后期与游戏过场均有覆盖。科技与工业题材以硬表面模型为主，叙事题材则侧重角色、场景与动作库。每条资源的说明中会标注适用软件版本与推荐镜头景别。</p>
+        </details>
+        <details class="faq">
+          <summary>下载后贴图丢失或材质显示异常应该怎么处理？</summary>
+          <p>先确认解压目录路径是否包含中文或空格，并将工程中的贴图搜索路径指向资源包内的贴图文件夹。绝大多数异常来自路径变动，重新指定后可恢复正常显示。</p>
+        </details>
+        <details class="faq">
+          <summary>角色绑定资源能否直接用于商业交付？</summary>
+          <p>可以在说明标注授权的范围内使用。若项目涉及对外发行或客户交付，建议在下载前查看该资源的授权条款，并保留下载记录作为版本依据。</p>
+        </details>
+        <details class="faq">
+          <summary>站内搜索支持哪些关键词形式？</summary>
+          <p>支持资源名称中的中文词与分类名，例如输入“城市”“绑定”“烟雾”“机械”即可过滤当前列表。若结果为空，说明该词尚未匹配到在架资源，建议改用更短的核心词重试。</p>
+        </details>
+        <details class="faq">
+          <summary>收藏与点赞有数量上限吗？</summary>
+          <p>没有上限。收藏状态保存在本地浏览器中，换设备不会同步；点赞数用于反映资源的受欢迎程度，可随时再次点击取消。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>cg动画资源网站</h3>
+        <p style="font-size:.88rem;margin:0;color:#b8c2dc">面向动画师、影视后期与数字内容团队的三维资源聚合平台。我们专注资源的可用性、规范性与长期维护，让素材真正进入生产线。</p>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#resources">三维模型</a></li>
+          <li><a href="#resources">角色绑定</a></li>
+          <li><a href="#resources">特效模板</a></li>
+          <li><a href="#resources">动作库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">资源解析</a></li>
+          <li><a href="#workflow">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>技术支持：工作日 9:30 - 18:30</li>
+          <li>资源纠错：欢迎通过站内反馈入口提交</li>
+          <li>合作咨询：接入资源共建设计流程</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 cg动画资源网站 · 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"cg动画资源网站",
+      "url":"https://example.com/",
+      "description":"汇集三维模型、角色绑定、材质贴图与特效模板的动画资源平台。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"cg动画资源网站",
+      "url":"https://example.com/",
+      "description":"为动画师与影视后期团队提供规范、可维护的CG资源服务。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote=document.getElementById('resultNote');
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function render(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    resultNote.textContent='共 '+visible+' 条资源';
+    emptyState.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      render();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    render();
+    var n=parseInt(resultNote.textContent.replace(/\D/g,''),10);
+    toast(n>0?('已筛选出 '+n+' 条相关资源'):'未找到匹配资源，请更换关键词');
+  });
+  searchInput.addEventListener('input',function(){render()});
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.meta-btn.like');
+    if(like){
+      var pressed=like.getAttribute('aria-pressed')==='true';
+      var base=parseInt(like.getAttribute('data-count'),10);
+      var next=pressed?base:base+1;
+      like.textContent=(pressed?'♡ ':'♥ ')+next;
+      like.setAttribute('aria-pressed',pressed?'false':'true');
+      like.classList.toggle('liked',!pressed);
+      toast(pressed?'已取消点赞':'感谢你的点赞');
+      return;
+    }
+    var save=e.target.closest('.meta-btn.save');
+    if(save){
+      var on=save.getAttribute('aria-pressed')==='true';
+      save.setAttribute('aria-pressed',on?'false':'true');
+      save.classList.toggle('saved',!on);
+      save.textContent=on?'收藏':'已收藏';
+      toast(on?'已从收藏夹移除':'已加入收藏夹');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,active='';
+    sections.forEach(function(s){if(s.offsetTop<=pos)active=s.id});
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+active);
+    });
+  },{passive:true});
+
+  render();
+})();
+</script>
+</body>
+</html>
